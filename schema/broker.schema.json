@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Canadian broker opt-out",
+  "type": "object",
+  "required": ["id", "name", "category", "domains", "method", "source", "verified"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "name": {"type": "string", "minLength": 1},
+    "category": {"enum": ["people_search", "b2b", "marketing", "ad_tech", "credit", "public_records", "telecom"]},
+    "domains": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$"}, "uniqueItems": true},
+    "parent": {"type": "string"},
+    "covers": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "method": {"enum": ["form", "email", "phone", "mail", "carrier", "in_person", "none"]},
+    "url": {"type": "string", "pattern": "^https://"},
+    "email": {"type": "string", "pattern": "^[^@\\s]+@[^@\\s]+\\.[a-z]{2,}$"},
+    "phone": {"type": "string"},
+    "requires": {"type": "array", "uniqueItems": true,
+                 "items": {"enum": ["email", "phone_call", "listing_url", "captcha", "account", "id_document", "signature"]}},
+    "timeline": {"type": "string"},
+    "recurs": {"type": "string"},
+    "notes": {"type": "string"},
+    "source": {"type": "string", "pattern": "^https://"},
+    "verified": {"type": ["string", "null"], "format": "date"},
+    "link": {"type": "object"}
+  }
+}

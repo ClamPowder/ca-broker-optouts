@@ -1,0 +1,31 @@
+name: weekly link check
+on:
+  schedule:
+    - cron: "41 10 * * 1"   # Mondays 10:41 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python build.py && python validate.py
+      - name: Check opt-out links
+        run: python check_links.py
+        continue-on-error: true
+      - run: python build.py   # fold link status into dist/
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: weekly-refresh
+          title: "Weekly link check"
+          commit-message: "Weekly link check"
+          body-path: status/broken.md
+          delete-branch: true
+          author: "ClamPowder <288717577+ClamPowder@users.noreply.github.com>"
+          committer: "ClamPowder <288717577+ClamPowder@users.noreply.github.com>"
