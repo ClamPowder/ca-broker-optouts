@@ -1,0 +1,116 @@
+{
+ "https://411.ca": {
+  "status": "blocked",
+  "code": 403,
+  "checked": "2026-12-21"
+ },
+ "https://ereg.elections.ca/": {
+  "status": "ok",
+  "code": 200,
+  "final_url": "https://ereg.elections.ca/en/ereg/index",
+  "checked": "2026-12-21"
+ },
+ "https://legal.epsilon.com/dsr/": {
+  "status": "ok",
+  "code": 200,
+  "final_url": "https://legal.epsilon.com/dsr",
+  "checked": "2026-12-21"
+ },
+ "https://liveramp.com/privacy/canada-your-rights": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://nuwber.com/removal/link": {
+  "status": "blocked",
+  "code": 403,
+  "checked": "2026-12-21"
+ },
+ "https://radaris.com/control/privacy": {
+  "status": "blocked",
+  "code": 403,
+  "checked": "2026-12-21"
+ },
+ "https://rocketreach.co/": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://support.cogeco.ca/hc/en-ca/articles/360059892993-How-do-I-remove-my-name-and-Home-Phone-number-from-the-directory": {
+  "status": "blocked",
+  "code": 403,
+  "checked": "2026-12-21"
+ },
+ "https://www.411numbers.ca": {
+  "status": "blocked",
+  "code": 403,
+  "checked": "2026-12-21"
+ },
+ "https://www.apollo.io/": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://www.canada411.ca/help.html?key=faq": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://www.canadapost-postescanada.ca/cpc/en/personal/receiving/consumers-choice.page": {
+  "status": "ok",
+  "code": 200,
+  "final_url": "https://www.canadapost-postescanada.ca/cpc/en/personal/consumers-choice.page",
+  "checked": "2026-12-21"
+ },
+ "https://www.canadapost-postescanada.ca/info/mc/personal/tools/canadacomplete/default.jsf": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://www.elections.on.ca/en/voting-in-ontario/voters-list/remove-voter-information-from-the-voters-list.html": {
+  "status": "error",
+  "code": 406,
+  "checked": "2026-12-21"
+ },
+ "https://www.electionsmanitoba.ca/en/Voting/InstructionsForRemoval": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://www.equifax.ca/personal/consumer-rights-complaints": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://www.lnnte-dncl.gc.ca/": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://www.peekyou.com/about/contact/optout": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://www.thecma.ca/consumers/do-not-mail": {
+  "status": "ok",
+  "code": 200,
+  "final_url": "https://www.thecma.ca/resources/consumer-centre/get-less-print-mail",
+  "checked": "2026-12-21"
+ },
+ "https://www.whitepages.com/suppression-requests": {
+  "status": "blocked",
+  "code": 403,
+  "checked": "2026-12-21"
+ },
+ "https://www.zoominfo.com/trust-center/your-privacy": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ },
+ "https://youradchoices.ca/en/tools": {
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-21"
+ }
+}
